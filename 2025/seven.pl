@@ -18,8 +18,8 @@ while (my $line = <>) {
             $split_count++;
 
             $tachyons[$index] = 0;
-            $tachyons[$index-1] = 1;
-            $tachyons[$index+1] = 1;
+            $tachyons[$index-1] = '.';
+            $tachyons[$index+1] = '.';
         }
     }
 }

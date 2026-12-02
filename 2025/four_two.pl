@@ -88,7 +88,7 @@ do {
         print "\n";
     }
 
-    # sleep(1);
+    sleep(1);
     print (("=") x $width);
     print "\n";
 }
